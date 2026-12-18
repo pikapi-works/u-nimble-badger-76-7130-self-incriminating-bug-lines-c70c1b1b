@@ -1,0 +1,1 @@
+Bug: app deleted my notes after I pressed 'Delete all notes' twice and typed DELETE to confirm.
